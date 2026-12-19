@@ -1,0 +1,17 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Student Report Card Generator",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/build/student_report_card.exe",
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      "environment": [],
+      "MIMode": "gdb",
+      "miDebuggerPath": "C:/msys64/ucrt64/bin/gdb.exe",
+      "preLaunchTask": "build"
+    }
+  ]
+}
