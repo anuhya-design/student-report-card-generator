@@ -1,4 +1,13 @@
 # Northstar Academy · Student Report Card Generator
+## 🌐 Live Demo
+
+Experience the Student Report Card Generator live:
+
+[🚀 Launch Application](https://student-report-card-generator-uqz3.onrender.com/)
+
+Hosted on Render using Docker.
+
+Note: The application may take a minute to load initially due to free-tier cloud hosting.
 
 A self-contained C++17 web application for student records, marks entry, weighted report cards, and school progress insights. The backend serves a vanilla HTML, CSS, and JavaScript frontend; no CDN, JavaScript package manager, or external font is used at runtime.
 
